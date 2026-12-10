@@ -1,1 +1,2 @@
 This is my first remote repo.
+I am learning how to use GitHub remotes.
